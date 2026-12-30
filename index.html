@@ -1,12 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/MyPorto/assets/favicon-5c3af704.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Muhammad Fauzan | Portofolio</title>
-    <script type="module" crossorigin src="/MyPorto/assets/index-292f5161.js"></script>
-    <link rel="stylesheet" href="/MyPorto/assets/index-ff3fe2a5.css">
+    <meta
+      name="description"
+      content="Muhammad Fauzan — Full-Stack Developer & AI Integration Specialist based in Indonesia."
+    />
+    <title>Muhammad Fauzan | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var isDark = saved ? saved === 'dark' : true;
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/MyPorto/assets/index-bf121a3b.js"></script>
+    <link rel="stylesheet" href="/MyPorto/assets/index-9024a870.css">
   </head>
   <body>
     <div id="root"></div>
